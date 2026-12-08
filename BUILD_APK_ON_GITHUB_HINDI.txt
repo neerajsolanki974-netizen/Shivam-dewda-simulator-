@@ -1,0 +1,12 @@
+SHIVAM DEWDA SIMULATOR - APK BANANE KE STEPS
+
+1. Is ZIP ko extract karke poora folder GitHub par ek nayi repository mein upload karein.
+2. GitHub repository kholen aur Actions tab par jaayein.
+3. Agar GitHub workflow enable karne ko kahe to enable karein.
+4. Left side mein 'Build Android APK' workflow kholen.
+5. 'Run workflow' dabayein aur green 'Run workflow' confirm karein.
+6. Build complete hone par workflow run kholen.
+7. Neeche Artifacts mein 'Shivam-Dewda-Simulator-APK' download karein.
+8. ZIP artifact ko phone mein extract karein. app-debug.apk par tap karke install karein.
+
+NOTE: Yeh debug APK testing/installation ke liye hai. Play Store upload ke liye signed release AAB/APK alag se banana hoga.
